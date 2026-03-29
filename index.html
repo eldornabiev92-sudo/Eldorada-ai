@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Eldorodo ai | Aura Luminous</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --primary: #5856D6;
+        --primary-light: #7D7AFF;
+        --bg-main: #0A0A0B;
+        --card-bg: rgba(255, 255, 255, 0.03);
+        --text-main: #FFFFFF;
+        --text-muted: #8E8E93;
+        --border: rgba(255, 255, 255, 0.08);
+      }
+      
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: var(--bg-main);
+        color: var(--text-main);
+        overflow-x: hidden;
+        margin: 0;
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      /* Background FX - Soft & Professional */
+      .bg-engine {
+        position: fixed;
+        inset: 0;
+        z-index: -2;
+        background: #000000;
+      }
+
+      .mesh-glow {
+        position: fixed;
+        width: 100vw;
+        height: 100vh;
+        z-index: -1;
+        background-image: 
+          radial-gradient(at 50% 0%, rgba(88, 86, 214, 0.15) 0, transparent 60%);
+        filter: blur(80px);
+      }
+
+      /* HeyGen-inspired Glassmorphism */
+      .glass-card {
+        background: rgba(255, 255, 255, 0.03);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .glass-card:hover {
+        background: rgba(255, 255, 255, 0.05);
+        border-color: rgba(255, 255, 255, 0.15);
+        transform: translateY(-2px);
+      }
+
+      /* Clean Typography */
+      .brand-title {
+        font-weight: 800;
+        letter-spacing: -0.02em;
+      }
+
+      .hologram-text {
+        background: linear-gradient(135deg, #FFFFFF 0%, #8E8E93 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      /* Custom Scrollbar */
+      .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+      .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+      .custom-scrollbar::-webkit-scrollbar-thumb { 
+        background: rgba(255, 255, 255, 0.1); 
+        border-radius: 10px; 
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb:hover { 
+        background: rgba(255, 255, 255, 0.2); 
+      }
+
+      /* Utility Classes */
+      .tech-mono {
+        font-family: 'JetBrains Mono', monospace;
+        letter-spacing: 0.1em;
+      }
+
+      /* Animations */
+      @keyframes fade-in {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      .animate-fade {
+        animation: fade-in 0.6s ease-out forwards;
+      }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "react/": "https://esm.sh/react@^19.2.3/",
+        "react": "https://esm.sh/react@^19.2.3",
+        "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+      }
+    }
+    </script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div class="bg-engine"></div>
+    <div class="mesh-glow"></div>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

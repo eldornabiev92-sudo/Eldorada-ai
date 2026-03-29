@@ -1,0 +1,17 @@
+
+fastapi
+uvicorn
+python-multipart
+celery
+redis
+elevenlabs
+imageio
+imageio-ffmpeg
+torch
+torchvision
+numpy
+tqdm
+scipy
+opencv-python
+ffmpeg-python
+Pillow

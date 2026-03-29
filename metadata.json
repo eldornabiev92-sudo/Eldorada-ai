@@ -1,0 +1,9 @@
+{
+  "name": "Eldorodo AI",
+  "description": "2026-yilning eng ilg'or neyron terminali. Video, tasvir va ovoz sintezi uchun maxsus platforma.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "geolocation"
+  ]
+}
